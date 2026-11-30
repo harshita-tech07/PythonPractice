@@ -12,3 +12,13 @@ sum=0
 for i in list1:
  sum= sum+i
 print(sum)
+
+
+
+def add():
+ a=int(input("enter the num1:"))
+ b=int(input("enter the num2:"))
+ print("sum:",a+b)
+  
+add()  
+  
